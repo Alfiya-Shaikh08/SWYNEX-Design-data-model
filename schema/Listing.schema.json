@@ -1,0 +1,35 @@
+{
+    "$jsonSchema":{
+        "bsonType":"object",
+        "required":[
+            "listing_id",
+            "provider",
+            "category",
+            "price",
+            "status"
+        ],
+        "properties":{
+            "listing_id":{
+                "bsonType":"string",
+                "description":"Unique Listing identifier"
+            },
+            "provider":{
+                "bsonType":"string"
+            },
+            "category":{
+                "bsonType":"string"
+            },
+            "price":{
+                "bsonType":"number"
+            },
+            "status":{
+                "bsonType":"string",
+                "enum":[
+                    "open",
+                    "pending",
+                    "closed"
+                ]
+            }
+        }
+    }
+}

@@ -1,0 +1,6 @@
+test_id,test_case,expected,observed,pass_fail
+T01,Valid listing,Accepted,Accepted,PASS
+T02,Missing listing_id,Rejected,Rejected,PASS
+T03,Negative price,Rejected,Rejected,PASS
+T04,Invalid status,Rejected,Rejected,PASS
+T05,Valid listing,Accepted,Accepted,PASS
