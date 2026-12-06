@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 SWYNEX Task 01 - Design Data Model
 
 1. About the Project
@@ -73,6 +72,3 @@ All validation tests passed.
 10. Evidence
 
 Screenshots of MongoDB connection, inserted records and validation testing are saved in the `evidence` folder.
-=======
-# SWYNEX-Design-data-model
->>>>>>> adb0034d38a72426d7d14334c3001b862a1b6674
