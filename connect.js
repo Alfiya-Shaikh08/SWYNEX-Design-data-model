@@ -4,7 +4,7 @@ dns.setServers(["8.8.8.8", "8.8.4.4"]);
 const { MongoClient } = require("mongodb");
 const fs = require("fs");
 
-const uri = "mongodb+srv://alfiyashaikh0186_db_user:t0tCCmqSElKI3xDo@cluster0.anslw5b.mongodb.net/?retryWrites=true&w=majority";
+const uri = "";
 
 const client = new MongoClient(uri);
 
